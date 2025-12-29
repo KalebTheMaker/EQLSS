@@ -29,7 +29,7 @@ public partial class Form1 : Form
         // Set the form icon
         try
         {
-            this.Icon = new Icon("eqlsss.ico");
+            this.Icon = new Icon("eqlss.ico");
         }
         catch
         {

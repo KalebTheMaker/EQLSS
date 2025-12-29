@@ -6,7 +6,7 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
-    <ApplicationIcon>eqlsss.ico</ApplicationIcon>
+    <ApplicationIcon>eqlss.ico</ApplicationIcon>
   </PropertyGroup>
 
   <ItemGroup>
