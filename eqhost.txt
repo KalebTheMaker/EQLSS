@@ -1,2 +1,0 @@
-[LoginServer]
-Host=login.peqtgcblarg.com:5998
